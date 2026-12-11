@@ -1220,10 +1220,13 @@ def generate_missing_monthly_pdfs(daily_map, cfg, now_local, include_current=Fal
 def run_update(days_fetch=2, include_current_pdf=False):
     load_env_file()
     cfg = load_config()
-    api_key = os.environ.get("WEATHERLINK_API_KEY")
-    api_secret = os.environ.get("WEATHERLINK_API_SECRET")
+    api_key = os.environ.get("WEATHERLINK_API_KEY", "").strip()
+    api_secret = os.environ.get("WEATHERLINK_API_SECRET", "").strip()
     if not api_key or not api_secret:
-        raise RuntimeError("Faltan las variables WEATHERLINK_API_KEY y WEATHERLINK_API_SECRET.")
+        raise RuntimeError(
+            "Faltan las variables WEATHERLINK_API_KEY y WEATHERLINK_API_SECRET. "
+            "Configuralas en Settings -> Secrets and variables -> Actions."
+        )
 
     tz = timezone(timedelta(hours=-3))
     now_local = datetime.now(tz)
