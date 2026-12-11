@@ -926,10 +926,10 @@
     "hora_max": "15:45",
     "temp_min": 18.7,
     "hora_min": "01:30",
-    "hum_media": 94.1,
+    "hum_media": 93.9,
     "hum_max": 96.7,
     "hum_min": 86,
-    "presion_med": 1009.2,
+    "presion_med": 1009.1,
     "lluvia_mm": 1.4,
     "lluvia_max_intensidad": 1.4,
     "rad_solar_max": 527,
@@ -940,6 +940,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.3,
-    "registros": 65
+    "registros": 66
   }
 ]
