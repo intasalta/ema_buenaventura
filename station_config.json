@@ -1,0 +1,16 @@
+{
+  "folder": "buenaventura",
+  "station_id": 200200,
+  "station_uuid": "5abda403-31c0-4f3a-864c-3b3d5530d095",
+  "name": "Finca Buenaventura",
+  "short_name": "GL15 Buenaventura",
+  "city": "El Yeso",
+  "province": "Salta",
+  "location_label": "El Yeso, Anta, Salta",
+  "latitude": -24.97721,
+  "longitude": -64.37366,
+  "elevation_m": 549,
+  "model": "Davis Vantage Pro2 (WeatherLink Live)",
+  "gateway_type": "WeatherLink Live",
+  "weatherlink_url": "https://www.weatherlink.com/browse/5abda403-31c0-4f3a-864c-3b3d5530d095"
+}

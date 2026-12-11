@@ -1,0 +1,43 @@
+{
+  "name": "Tiempo Finca Buenaventura - Grupo Lucci",
+  "short_name": "Finca Buenaventura",
+  "start_url": "./tiempo_hoy.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090d16",
+  "theme_color": "#090d16",
+  "description": "Estación Meteorológica Automática Finca Buenaventura - Grupo Lucci (El Yeso, Anta, Salta)",
+  "icons": [
+    {
+      "src": "./icono_app.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icono_app.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icono_app.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icono_app.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./logo_inta.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
