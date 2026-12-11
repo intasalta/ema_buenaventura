@@ -921,12 +921,12 @@
   },
   {
     "fecha": "2026-12-11",
-    "temp_media": 19.9,
+    "temp_media": 20.0,
     "temp_max": 23.0,
     "hora_max": "13:30",
     "temp_min": 18.7,
     "hora_min": "01:30",
-    "hum_media": 94.7,
+    "hum_media": 94.6,
     "hum_max": 96.7,
     "hum_min": 87.1,
     "presion_med": 1009.3,
@@ -940,6 +940,6 @@
     "dir_dom": "SW",
     "grados_calor": 0.0,
     "grados_frio": 1.0,
-    "registros": 59
+    "registros": 60
   }
 ]
