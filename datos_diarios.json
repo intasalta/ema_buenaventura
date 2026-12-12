@@ -944,7 +944,7 @@
   },
   {
     "fecha": "2026-12-12",
-    "temp_media": 23.3,
+    "temp_media": 23.4,
     "temp_max": 29.4,
     "hora_max": "13:45",
     "temp_min": 20.2,
@@ -963,6 +963,6 @@
     "dir_dom": "SE",
     "grados_calor": 0.0,
     "grados_frio": 4.2,
-    "registros": 79
+    "registros": 80
   }
 ]
