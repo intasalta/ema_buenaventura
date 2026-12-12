@@ -949,7 +949,7 @@
     "hora_max": "13:45",
     "temp_min": 20.2,
     "hora_min": "06:00",
-    "hum_media": 89.6,
+    "hum_media": 89.7,
     "hum_max": 97.0,
     "hum_min": 68.8,
     "presion_med": 1007.5,
@@ -962,7 +962,7 @@
     "hora_rafaga": "14:30",
     "dir_dom": "SE",
     "grados_calor": 0.0,
-    "grados_frio": 4.4,
-    "registros": 83
+    "grados_frio": 4.5,
+    "registros": 84
   }
 ]
