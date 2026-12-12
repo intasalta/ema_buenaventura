@@ -1,7 +1,7 @@
 {
-  "ts": 1797032434,
+  "ts": 1797033634,
   "station_date": "11/12/2026",
-  "station_time": "20:40",
+  "station_time": "21:00",
   "is_wlip": false,
   "temp_out": 20.5,
   "hum_out": 96.0,
@@ -12,15 +12,15 @@
   "thsw_index": 20.9,
   "temp_in": 30.2,
   "hum_in": 54.0,
-  "wind_speed": 6.4,
-  "wind_speed_10m": 6.7,
-  "wind_gust_10m": 12.9,
-  "wind_deg": 234,
+  "wind_speed": 9.7,
+  "wind_speed_10m": 9.0,
+  "wind_gust_10m": 16.1,
+  "wind_deg": 236,
   "wind_dir": "SW",
-  "bar": 1009.8,
+  "bar": 1010.2,
   "bar_trend": "Subiendo rápidamente",
   "rain_day": 2.6,
-  "rain_rate": 0.8,
+  "rain_rate": 0.0,
   "rain_storm": 2.6,
   "rain_month": 18.8,
   "rain_year": 811.4,
@@ -56,5 +56,5 @@
   "hi_wind_speed": 19.3,
   "hi_monthly_wind_speed": 49.9,
   "hi_yearly_wind_speed": 82.1,
-  "generated_at": "2026-12-11 20:45:53"
+  "generated_at": "2026-12-11 21:01:40"
 }
