@@ -952,7 +952,7 @@
     "hum_media": 89.4,
     "hum_max": 97.0,
     "hum_min": 68.8,
-    "presion_med": 1007.8,
+    "presion_med": 1007.7,
     "lluvia_mm": 0.8,
     "lluvia_max_intensidad": 0.2,
     "rad_solar_max": 1419,
@@ -962,7 +962,7 @@
     "hora_rafaga": "14:30",
     "dir_dom": "SE",
     "grados_calor": 0.0,
-    "grados_frio": 3.8,
-    "registros": 74
+    "grados_frio": 3.9,
+    "registros": 75
   }
 ]
