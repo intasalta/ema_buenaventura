@@ -952,17 +952,17 @@
     "hum_media": 96.6,
     "hum_max": 97.0,
     "hum_min": 96.3,
-    "presion_med": 1011.1,
+    "presion_med": 1011.0,
     "lluvia_mm": 0.8,
     "lluvia_max_intensidad": 0.2,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 4.6,
+    "viento_med": 4.7,
     "rafaga_max": 9.7,
     "hora_rafaga": "00:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 0.2,
-    "registros": 6
+    "registros": 7
   }
 ]
