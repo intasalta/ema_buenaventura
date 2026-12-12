@@ -960,9 +960,9 @@
     "viento_med": 5.9,
     "rafaga_max": 27.4,
     "hora_rafaga": "14:30",
-    "dir_dom": "SE",
+    "dir_dom": "ESE",
     "grados_calor": 0.0,
-    "grados_frio": 4.5,
-    "registros": 84
+    "grados_frio": 4.6,
+    "registros": 85
   }
 ]
