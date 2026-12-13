@@ -978,7 +978,7 @@
     "presion_med": 1004.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 14,
+    "rad_solar_max": 26,
     "et_mm": 0.0,
     "viento_med": 0.2,
     "rafaga_max": 6.4,
@@ -986,6 +986,6 @@
     "dir_dom": "NNE",
     "grados_calor": 0.0,
     "grados_frio": 1.7,
-    "registros": 30
+    "registros": 31
   }
 ]
