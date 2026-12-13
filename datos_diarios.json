@@ -975,7 +975,7 @@
     "hum_media": 96.6,
     "hum_max": 97,
     "hum_min": 96.0,
-    "presion_med": 1004.6,
+    "presion_med": 1004.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
@@ -986,6 +986,6 @@
     "dir_dom": "NNE",
     "grados_calor": 0.0,
     "grados_frio": 1.0,
-    "registros": 17
+    "registros": 18
   }
 ]
