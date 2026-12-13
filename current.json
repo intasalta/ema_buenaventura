@@ -1,7 +1,7 @@
 {
-  "ts": 1797126334,
+  "ts": 1797127234,
   "station_date": "12/12/2026",
-  "station_time": "22:45",
+  "station_time": "23:00",
   "is_wlip": false,
   "temp_out": 24.1,
   "hum_out": 96.0,
@@ -56,5 +56,5 @@
   "hi_wind_speed": 27.4,
   "hi_monthly_wind_speed": 49.9,
   "hi_yearly_wind_speed": 82.1,
-  "generated_at": "2026-12-12 22:46:06"
+  "generated_at": "2026-12-12 23:01:31"
 }
