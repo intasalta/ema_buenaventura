@@ -978,14 +978,14 @@
     "presion_med": 1004.2,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 56,
-    "et_mm": 0.0,
+    "rad_solar_max": 81,
+    "et_mm": 0.03,
     "viento_med": 0.2,
     "rafaga_max": 6.4,
     "hora_rafaga": "02:30",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 1.8,
-    "registros": 33
+    "grados_frio": 1.9,
+    "registros": 34
   }
 ]
