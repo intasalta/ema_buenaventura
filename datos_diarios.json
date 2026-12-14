@@ -995,20 +995,20 @@
     "hora_max": "00:00",
     "temp_min": 22.1,
     "hora_min": "05:00",
-    "hum_media": 91.9,
+    "hum_media": 91.7,
     "hum_max": 94.7,
-    "hum_min": 88.1,
+    "hum_min": 87.9,
     "presion_med": 1006.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 13.9,
+    "viento_med": 13.5,
     "rafaga_max": 30.6,
     "hora_rafaga": "02:45",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
-    "grados_frio": 1.1,
-    "registros": 24
+    "grados_frio": 1.2,
+    "registros": 25
   }
 ]
