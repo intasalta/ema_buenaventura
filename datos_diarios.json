@@ -1162,14 +1162,14 @@
     "presion_med": 1011.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 121,
+    "rad_solar_max": 139,
     "et_mm": 0.0,
     "viento_med": 1.2,
     "rafaga_max": 12.9,
     "hora_rafaga": "02:30",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 2.7,
-    "registros": 32
+    "grados_frio": 2.8,
+    "registros": 33
   }
 ]
