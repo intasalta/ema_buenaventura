@@ -1221,24 +1221,24 @@
   {
     "fecha": "2026-12-24",
     "temp_media": 31.8,
-    "temp_max": 35.4,
-    "hora_max": "11:00",
+    "temp_max": 35.9,
+    "hora_max": "11:30",
     "temp_min": 29.1,
     "hora_min": "07:00",
-    "hum_media": 54.6,
+    "hum_media": 54.5,
     "hum_max": 63.2,
     "hum_min": 45.7,
-    "presion_med": 1002.5,
+    "presion_med": 1002.6,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 821,
+    "rad_solar_max": 856,
     "et_mm": 1.83,
-    "viento_med": 5.1,
+    "viento_med": 5.2,
     "rafaga_max": 32.2,
     "hora_rafaga": "11:00",
     "dir_dom": "N",
     "grados_calor": 0.0,
-    "grados_frio": 6.7,
-    "registros": 47
+    "grados_frio": 6.9,
+    "registros": 48
   }
 ]
