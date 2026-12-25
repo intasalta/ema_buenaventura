@@ -1251,17 +1251,17 @@
     "hum_media": 88.6,
     "hum_max": 92.2,
     "hum_min": 80.2,
-    "presion_med": 1006.1,
+    "presion_med": 1006.0,
     "lluvia_mm": 1.8,
     "lluvia_max_intensidad": 30.6,
-    "rad_solar_max": 156,
-    "et_mm": 0.1,
-    "viento_med": 9.0,
+    "rad_solar_max": 207,
+    "et_mm": 0.18,
+    "viento_med": 8.9,
     "rafaga_max": 40.2,
     "hora_rafaga": "02:30",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
-    "grados_frio": 3.1,
-    "registros": 33
+    "grados_frio": 3.2,
+    "registros": 34
   }
 ]
