@@ -1266,7 +1266,7 @@
   },
   {
     "fecha": "2026-12-26",
-    "temp_media": 33.9,
+    "temp_media": 33.7,
     "temp_max": 34.7,
     "hora_max": "00:30",
     "temp_min": 31.8,
@@ -1279,12 +1279,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0,
     "et_mm": 0.15,
-    "viento_med": 2.0,
-    "rafaga_max": 11.3,
-    "hora_rafaga": "00:15",
+    "viento_med": 2.2,
+    "rafaga_max": 14.5,
+    "hora_rafaga": "02:15",
     "dir_dom": "NE",
     "grados_calor": 0.0,
-    "grados_frio": 1.8,
-    "registros": 10
+    "grados_frio": 1.9,
+    "registros": 11
   }
 ]
