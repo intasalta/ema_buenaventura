@@ -1294,7 +1294,7 @@
     "hora_max": "00:45",
     "temp_min": 17.6,
     "hora_min": "02:30",
-    "hum_media": 81.3,
+    "hum_media": 81.4,
     "hum_max": 84.6,
     "hum_min": 74.6,
     "presion_med": 1018.6,
@@ -1308,6 +1308,6 @@
     "dir_dom": "NNW",
     "grados_calor": 0.0,
     "grados_frio": 0.1,
-    "registros": 25
+    "registros": 26
   }
 ]
