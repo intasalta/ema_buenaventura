@@ -1294,7 +1294,7 @@
     "hora_max": "15:45",
     "temp_min": 17.6,
     "hora_min": "02:30",
-    "hum_media": 67.8,
+    "hum_media": 67.5,
     "hum_max": 86.4,
     "hum_min": 41.1,
     "presion_med": 1018.2,
@@ -1308,6 +1308,6 @@
     "dir_dom": "ESE",
     "grados_calor": 0.0,
     "grados_frio": 3.6,
-    "registros": 79
+    "registros": 80
   }
 ]
