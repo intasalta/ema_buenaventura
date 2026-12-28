@@ -1325,12 +1325,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0.0,
     "et_mm": 0.0,
-    "viento_med": 1.8,
+    "viento_med": 1.7,
     "rafaga_max": 6.4,
     "hora_rafaga": "03:15",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 0.8,
-    "registros": 24
+    "grados_frio": 0.9,
+    "registros": 25
   }
 ]
