@@ -1313,14 +1313,14 @@
   {
     "fecha": "2026-12-28",
     "temp_media": 21.4,
-    "temp_max": 22.6,
+    "temp_max": 22.7,
     "hora_max": "00:00",
     "temp_min": 20.9,
     "hora_min": "03:45",
     "hum_media": 77.6,
     "hum_max": 81.1,
     "hum_min": 72.8,
-    "presion_med": 1014.6,
+    "presion_med": 1014.7,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 95,
@@ -1331,6 +1331,6 @@
     "dir_dom": "NNW",
     "grados_calor": 0.0,
     "grados_frio": 1.1,
-    "registros": 32
+    "registros": 33
   }
 ]
