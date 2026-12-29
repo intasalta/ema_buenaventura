@@ -1346,14 +1346,14 @@
     "presion_med": 1008.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
-    "rad_solar_max": 120,
-    "et_mm": 0.0,
+    "rad_solar_max": 179,
+    "et_mm": 0.05,
     "viento_med": 0.7,
     "rafaga_max": 9.7,
     "hora_rafaga": "06:00",
     "dir_dom": "NNW",
     "grados_calor": 0.0,
-    "grados_frio": 1.5,
-    "registros": 33
+    "grados_frio": 1.6,
+    "registros": 34
   }
 ]
