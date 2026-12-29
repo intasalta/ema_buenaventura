@@ -1338,12 +1338,12 @@
     "temp_media": 23.8,
     "temp_max": 24.6,
     "hora_max": "00:00",
-    "temp_min": 22.8,
-    "hora_min": "02:15",
-    "hum_media": 73.0,
-    "hum_max": 75.7,
+    "temp_min": 22.7,
+    "hora_min": "02:45",
+    "hum_media": 73.2,
+    "hum_max": 76.6,
     "hum_min": 69.2,
-    "presion_med": 1009.6,
+    "presion_med": 1009.5,
     "lluvia_mm": 0.0,
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 0,
@@ -1354,6 +1354,6 @@
     "dir_dom": "NW",
     "grados_calor": 0.0,
     "grados_frio": 0.8,
-    "registros": 12
+    "registros": 13
   }
 ]
