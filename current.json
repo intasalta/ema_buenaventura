@@ -49,12 +49,12 @@
   "hi_yearly_humidity": 97.0,
   "low_barometer": 1003.3,
   "low_barometer_time": "04:15",
-  "hi_barometer": 1005.3,
-  "hi_barometer_time": "00:15",
+  "hi_barometer": 1005.7,
+  "hi_barometer_time": "00:00",
   "low_monthly_barometer": 1000.3,
   "hi_monthly_barometer": 1023.4,
-  "hi_wind_speed": 11.3,
+  "hi_wind_speed": 12.9,
   "hi_monthly_wind_speed": 62.8,
   "hi_yearly_wind_speed": 82.1,
-  "generated_at": "2026-12-30 05:16:05"
+  "generated_at": "2026-12-30 05:20:06"
 }
