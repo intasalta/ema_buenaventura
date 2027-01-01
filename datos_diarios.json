@@ -1404,13 +1404,13 @@
   },
   {
     "fecha": "2027-01-01",
-    "temp_media": 21.8,
+    "temp_media": 21.7,
     "temp_max": 23.3,
     "hora_max": "03:15",
     "temp_min": 20.7,
     "hora_min": "04:00",
-    "hum_media": 82.9,
-    "hum_max": 89.3,
+    "hum_media": 83.2,
+    "hum_max": 89.6,
     "hum_min": 73.2,
     "presion_med": 1017.9,
     "lluvia_mm": 0.0,
@@ -1423,6 +1423,6 @@
     "dir_dom": "ENE",
     "grados_calor": 0.0,
     "grados_frio": 0.9,
-    "registros": 23
+    "registros": 24
   }
 ]
