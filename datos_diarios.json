@@ -1417,12 +1417,12 @@
     "lluvia_max_intensidad": 0.0,
     "rad_solar_max": 1345,
     "et_mm": 4.19,
-    "viento_med": 5.4,
+    "viento_med": 5.3,
     "rafaga_max": 27.4,
     "hora_rafaga": "12:45",
     "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 6.9,
-    "registros": 88
+    "registros": 89
   }
 ]
