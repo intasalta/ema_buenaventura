@@ -1428,11 +1428,11 @@
   {
     "fecha": "2027-01-02",
     "temp_media": 24.8,
-    "temp_max": 26.0,
-    "hora_max": "09:30",
+    "temp_max": 26.1,
+    "hora_max": "09:45",
     "temp_min": 24.2,
     "hora_min": "06:15",
-    "hum_media": 77.4,
+    "hum_media": 77.3,
     "hum_max": 80.9,
     "hum_min": 71.9,
     "presion_med": 1017.8,
@@ -1445,7 +1445,7 @@
     "hora_rafaga": "00:15",
     "dir_dom": "E",
     "grados_calor": 0.0,
-    "grados_frio": 2.8,
-    "registros": 40
+    "grados_frio": 2.9,
+    "registros": 41
   }
 ]
